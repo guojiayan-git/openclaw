@@ -1,0 +1,8 @@
+# 依赖目录
+node_modules/
+openclaw-platform/node_modules/
+openclaw-platform/.vite/
+openclaw-platform/dist/
+
+# 系统文件
+.DS_Store
